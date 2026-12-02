@@ -4,8 +4,8 @@
 [![npm downloads](https://img.shields.io/npm/dm/clearlane-mcp.svg)](https://www.npmjs.com/package/clearlane-mcp)
 [![License: MIT](https://img.shields.io/npm/l/clearlane-mcp.svg)](./LICENSE)
 [![Node.js >=20](https://img.shields.io/node/v/clearlane-mcp.svg)](https://www.npmjs.com/package/clearlane-mcp)
-[![CI](https://github.com/roshaninfordham/clearlane/actions/workflows/ci.yml/badge.svg)](https://github.com/roshaninfordham/clearlane/actions/workflows/ci.yml)
-[![GitHub repo](https://img.shields.io/badge/GitHub-roshaninfordham%2Fclearlane-181717?logo=github)](https://github.com/roshaninfordham/clearlane)
+[![CI](https://github.com/roshanoss/clearlane/actions/workflows/ci.yml/badge.svg)](https://github.com/roshanoss/clearlane/actions/workflows/ci.yml)
+[![GitHub repo](https://img.shields.io/badge/GitHub-roshaninfordham%2Fclearlane-181717?logo=github)](https://github.com/roshanoss/clearlane)
 
 Audit-ready bus reliability investigations from MTA + NYC Open Data + optional vision evidence.
 
@@ -19,16 +19,16 @@ ClearLane turns scattered MTA, Bus Time, NYC Open Data, 311, and optional camera
 
 ## System Architecture
 
-![ClearLane MCP system architecture](https://raw.githubusercontent.com/roshaninfordham/clearlane/main/docs/assets/system-architecture.svg)
+![ClearLane MCP system architecture](https://raw.githubusercontent.com/roshanoss/clearlane/main/docs/assets/system-architecture.svg)
 
 ## Output Flow
 
-![ClearLane MCP output flow](https://raw.githubusercontent.com/roshaninfordham/clearlane/main/docs/assets/output-flow.svg)
+![ClearLane MCP output flow](https://raw.githubusercontent.com/roshanoss/clearlane/main/docs/assets/output-flow.svg)
 
 ## Package Links
 
 - npm package: [clearlane-mcp](https://www.npmjs.com/package/clearlane-mcp)
-- GitHub repository: [roshaninfordham/clearlane](https://github.com/roshaninfordham/clearlane)
+- GitHub repository: [roshaninfordham/clearlane](https://github.com/roshanoss/clearlane)
 - Download stats: [npm downloads](https://www.npmjs.com/package/clearlane-mcp)
 - License: [MIT](./LICENSE)
 - Architecture diagram: [docs/architecture.md](./docs/architecture.md)
