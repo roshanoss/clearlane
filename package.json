@@ -22,12 +22,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/roshaninfordham/clearlane.git"
+    "url": "git+https://github.com/roshanoss/clearlane.git"
   },
   "bugs": {
-    "url": "https://github.com/roshaninfordham/clearlane/issues"
+    "url": "https://github.com/roshanoss/clearlane/issues"
   },
-  "homepage": "https://github.com/roshaninfordham/clearlane#readme",
+  "homepage": "https://github.com/roshanoss/clearlane#readme",
   "publishConfig": {
     "access": "public"
   },
